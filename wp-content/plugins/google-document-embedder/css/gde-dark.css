@@ -32,7 +32,7 @@
 
 /* toolbar buttons (desktop) */
 .toolbar-button-icon {
-	background-image: url("/wp-content/plugins/google-document-embedder/img/gde-dark-sprites.png");
+	background-image: url("https://daniel-martello.github.io/DivulgandoCienciaBlog/wp-content/plugins/google-document-embedder/img/gde-dark-sprites.png");
 }
 
 /* toolbar button mouseover effect (desktop) */
@@ -48,16 +48,16 @@
 
 /* toolbar buttons (mobile)	*/
 .mobile-icon-zoom-out {
-	background: url("/wp-content/plugins/google-document-embedder/img/gde-dark-m-sprites.png") no-repeat 0 0px;
+	background: url("https://daniel-martello.github.io/DivulgandoCienciaBlog/wp-content/plugins/google-document-embedder/img/gde-dark-m-sprites.png") no-repeat 0 0px;
 }
 .mobile-icon-zoom-in {
-	background: url("/wp-content/plugins/google-document-embedder/img/gde-dark-m-sprites.png") no-repeat 0 -18px;
+	background: url("https://daniel-martello.github.io/DivulgandoCienciaBlog/wp-content/plugins/google-document-embedder/img/gde-dark-m-sprites.png") no-repeat 0 -18px;
 }
 .mobile-icon-left {
-	background: url("/wp-content/plugins/google-document-embedder/img/gde-dark-m-sprites.png") no-repeat 0 -36px;
+	background: url("https://daniel-martello.github.io/DivulgandoCienciaBlog/wp-content/plugins/google-document-embedder/img/gde-dark-m-sprites.png") no-repeat 0 -36px;
 }
 .mobile-icon-right {
-	background: url("/wp-content/plugins/google-document-embedder/img/gde-dark-m-sprites.png") no-repeat 0 -54px;
+	background: url("https://daniel-martello.github.io/DivulgandoCienciaBlog/wp-content/plugins/google-document-embedder/img/gde-dark-m-sprites.png") no-repeat 0 -54px;
 }
 
 /* CONTENT AREA STYLES *****/
